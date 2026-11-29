@@ -172,6 +172,6 @@ Result: Clean Vite production build with zero errors.
 
 ## 📖 Comprehensive Lab Setup Guide
 
-For full Virtual Machine lab deployment instructions (Kali Linux Attacker VM `192.168.1.100`, Ubuntu Victim VM `192.168.1.50`, and Ollama LLaMA 3 model serving), refer to [lab_setup_guide.md](file:///d:/Programming/First%20Year%20Cybersecurity%20Project/lab_setup_guide.md).
+For full Virtual Machine lab deployment instructions (Kali Linux Attacker VM `192.168.1.100`, Ubuntu Victim VM `192.168.1.50`, and Ollama LLaMA 3 model serving), refer to [lab_setup_guide.md](./lab_setup_guide.md).
 
 
